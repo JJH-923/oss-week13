@@ -28,6 +28,7 @@ export async function ask(question) {
           content: question,
         },
       ],
+      reasoning_effort: "low",
     }),
   });
 
